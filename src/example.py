@@ -18,16 +18,8 @@ def set_params():
     # --- Laser / process parameters ---
     args.power = 70             # laser power [W]
 
-    # --- Ti-6Al-4V thermophysical properties ---
-    args.rho = 4.43e-6          # density [kg/mm^3]  (4,430 kg/m^3)
-    args.c_p = 560.             # specific heat [J/(kg*K)]
-    args.kappa_T = 7e-3         # thermal conductivity [W/(mm*K)]  (~7 W/(m*K))
-    args.T_melt = 1928.         # liquidus temperature [K] (Wu & Zhang 2018)
-    args.T_ambient = 300.       # ambient/preheat temperature [K]
-    args.emissivity = 0.35      # surface emissivity (Ti alloys: 0.3-0.4)
-
     # --- Crystallographic anisotropy ---
-    args.anisotropy = 0.05      # 4-fold anisotropy for Ti-6Al-4V (Gong & Chou Table I)
+    args.anisotropy = 0.03      # 4-fold anisotropy for Ti-6Al-4V (Gong & Chou Table I)
 
     # --- Phase-field calibration parameters (yields sigma ≈ 0.5 J/m^2 matching Gong & Chou 2015) ---
     args.m_p = 1.2e-4           # phase driving force [J/mm^3]
