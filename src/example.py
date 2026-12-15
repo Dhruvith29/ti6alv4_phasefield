@@ -15,12 +15,7 @@ def set_params():
     '''
     args.case = 'fd_example'
     args.num_grains = 20000
-    args.domain_length = 1.
-    args.domain_width = 0.2
-    args.domain_height = 0.1
-
     # --- Laser / process parameters ---
-    args.r_beam = 0.04          # beam radius [mm]
     args.power = 70             # laser power [W]
 
     # --- Ti-6Al-4V thermophysical properties ---
